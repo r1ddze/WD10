@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Полина – сайт-визитка</title>
+  <meta name="description" content="Сайт-визитка Полины, начинающего веб-разработчика.">
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+<div class="preloader" id="preloader">
+  <div class="preloader-content">
+    <div class="preloader-logo">POLINA<span>.</span></div>
+
+    <div class="preloader-line">
+      <div class="preloader-progress"></div>
+    </div>
+
+  </div>
+</div>
+
+  <main>
+
+<nav class="site-nav" aria-label="Главная навигация">
+
+  <a href="#top" class="nav-logo">
+    POLINA<span>.</span>
+  </a>
+
+  <button class="menu-toggle" type="button"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+          aria-controls="nav-links">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <div class="nav-links" id="nav-links">
+    <a href="#top" class="nav-link">Главная</a>
+    <a href="#achievements" class="nav-link">Достижения</a>
+    <a href="#technologies" class="nav-link">Технологии</a>
+    <a href="#feedback" class="nav-link">Обратная связь</a>
+    <a href="#contacts" class="nav-link">Контакты</a>
+  </div>
+
+</nav>
+
+    <section class="hero" id="top" aria-labelledby="hero-title">
+
+      <div class="copy">
+        <div class="eyebrow">
+          <span class="dot"></span>
+          Сайт-визитка · Портфолио
+        </div>
+
+        <h1 id="hero-title">
+          Привет!<br>
+          Я <span>Полина</span>
+        </h1>
+
+        <h2>Начинающий веб-разработчик</h2>
+
+        <p class="description">
+          Изучаю создание сайтов и интерфейсов, люблю аккуратный
+          дизайн и внимание к деталям. Открыта новым идеям,
+          интересным задачам и сотрудничеству.
+        </p>
+
+        <div class="actions">
+          <a class="btn primary" href="https://mail.google.com/mail/u/0/#compose?to=polinaridz@gmail.com" target="_blank" rel="noopener noreferrer">
+            Связаться со мной ↗
+          </a>
+
+          <a
+            class="btn secondary"
+            href="https://t.me/roachriddze"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Написать в Telegram
+          </a>
+        </div>
+
+        <div class="contact" id="contacts">
+          <a href="https://mail.google.com/mail/u/0/#compose?to=polinaridz@gmail.com" target="_blank" rel="noopener noreferrer">
+            polinaridz@gmail.com
+          </a>
+
+          <a
+            href="https://t.me/roachriddze"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            @roachriddze
+          </a>
+        </div>
+      </div>
+
+      <div class="visual">
+        <img
+          class="portrait"
+          src="polina_photo.jpg"
+          alt="Фотография Полины"
+        >
+
+        <div class="note">Рада знакомству ✳</div>
+      </div>
+    </section>
+
+<section class="achievements" id="achievements">
+
+  <div class="achievements-inner">
+    <div class="achievements-header">
+
+      <div class="achievements-heading">
+        <span class="achievements-overline">
+          <span class="overline-dot"></span>
+          МОЙ ПУТЬ И МОИ УСПЕХИ
+        </span>
+
+        <h2>
+          Маленькие шаги,<br>
+          <span>большие достижения.</span>
+        </h2>
+
+        <p>
+          Каждый новый навык – это возможность создавать
+          что-то интересное. Вот чему я уже научилась
+          на пути в веб-разработку.
+        </p>
+      </div>
+
+      <div class="achievements-side">
+        <span class="side-star">✳</span>
+        <span class="side-text">LEARNING<br>BY DOING</span>
+      </div>
+
+    </div>
+
+
+    <div class="carousel-shell achievements-carousel" data-carousel="achievements">
+      <button class="carousel-arrow carousel-prev" type="button" aria-label="Предыдущие достижения">←</button>
+      <div class="carousel-viewport" tabindex="0" aria-label="Карусель достижений">
+        <div class="carousel-track achievement-list">
+          <article class="achievement-card card-html">
+            <div class="card-top"><span class="card-number">01 / 08</span><span class="card-symbol">&lt;/&gt;</span></div>
+            <div class="card-content"><span class="card-category">ПЕРВЫЙ ШАГ</span><h3>Знакомство<br>с HTML</h3><p>Научилась создавать основу веб-страниц: работать с заголовками, текстом, ссылками и изображениями.</p></div>
+            <div class="card-bottom"><span>СТРУКТУРА САЙТА</span><span class="card-arrow">↗</span></div>
+          </article>
+          <article class="achievement-card card-css">
+            <div class="card-top"><span class="card-number">02 / 08</span><span class="card-symbol">✳</span></div>
+            <div class="card-content"><span class="card-category">ВИЗУАЛЬНАЯ ЧАСТЬ</span><h3>Изучение<br>CSS</h3><p>Осваиваю оформление сайтов: подбираю цвета, шрифты, отступы и внешний вид элементов.</p></div>
+            <div class="card-bottom"><span>СТИЛЬ И ДИЗАЙН</span><span class="card-arrow">↗</span></div>
+          </article>
+          <article class="achievement-card card-flex">
+            <div class="card-top"><span class="card-number">03 / 08</span><span class="card-symbol">▤</span></div>
+            <div class="card-content"><span class="card-category">ГИБКАЯ ВЁРСТКА</span><h3>Работа<br>с Flexbox</h3><p>Учусь выстраивать элементы в строки и колонки, управлять расстояниями и создавать макеты.</p></div>
+            <div class="card-bottom"><span>РАСПОЛОЖЕНИЕ ЭЛЕМЕНТОВ</span><span class="card-arrow">↗</span></div>
+          </article>
+          <article class="achievement-card card-grid">
+            <div class="card-top"><span class="card-number">04 / 08</span><span class="card-symbol">▦</span></div>
+            <div class="card-content"><span class="card-category">СЕТКА И КОМПОЗИЦИЯ</span><h3>Работа<br>с CSS Grid</h3><p>Изучила сеточную модель и научилась размещать элементы по строкам и столбцам.</p></div>
+            <div class="card-bottom"><span>СЕТКИ И МАКЕТЫ</span><span class="card-arrow">↗</span></div>
+          </article>
+          <article class="achievement-card card-js">
+            <div class="card-top"><span class="card-number">05 / 08</span><span class="card-symbol">JS</span></div>
+            <div class="card-content"><span class="card-category">ИНТЕРАКТИВНОСТЬ</span><h3>Изучение<br>JavaScript</h3><p>Знакомлюсь с основами JavaScript: переменными, условиями, функциями и обработчиками событий.</p></div>
+            <div class="card-bottom"><span>ЛОГИКА САЙТА</span><span class="card-arrow">↗</span></div>
+          </article>
+          <article class="achievement-card card-dom">
+            <div class="card-top"><span class="card-number">06 / 08</span><span class="card-symbol">⌘</span></div>
+            <div class="card-content"><span class="card-category">РАБОТА С ЭЛЕМЕНТАМИ</span><h3>Работа<br>с DOM</h3><p>Учусь обращаться к элементам страницы, изменять содержимое и стили, реагировать на действия пользователя.</p></div>
+            <div class="card-bottom"><span>УПРАВЛЕНИЕ СТРАНИЦЕЙ</span><span class="card-arrow">↗</span></div>
+          </article>
+          <article class="achievement-card card-responsive">
+            <div class="card-top"><span class="card-number">07 / 08</span><span class="card-symbol">↔</span></div>
+            <div class="card-content"><span class="card-category">АДАПТИВНЫЙ ДИЗАЙН</span><h3>Навыки<br>адаптивной вёрстки</h3><p>Настраиваю страницы так, чтобы они удобно отображались на компьютерах, планшетах и смартфонах.</p></div>
+            <div class="card-bottom"><span>РАЗНЫЕ УСТРОЙСТВА</span><span class="card-arrow">↗</span></div>
+          </article>
+          <article class="achievement-card card-project">
+            <div class="card-top"><span class="card-number">08 / 08</span><span class="card-symbol">✧</span></div>
+            <div class="card-content"><span class="card-category">МОЯ ПРАКТИКА</span><h3>Создание<br>сайта-визитки</h3><p>Создаю собственный сайт, объединяя HTML, CSS и JavaScript в одном проекте.</p></div>
+            <div class="card-bottom"><span>ПЕРВЫЙ ПРОЕКТ</span><span class="card-arrow">↗</span></div>
+          </article>
+        </div>
+      </div>
+      <button class="carousel-arrow carousel-next" type="button" aria-label="Следующие достижения">→</button>
+    </div>
+
+    <div class="achievements-bottom">
+      <div class="bottom-line"></div>
+
+      <p>
+        <span>✳</span>
+        И это только начало моей истории!
+      </p>
+
+      <div class="bottom-line"></div>
+    </div>
+
+  </div>
+</section>
+
+<section class="technologies" id="technologies">
+
+  <div class="technologies-inner">
+
+    <div class="technologies-header">
+
+      <span class="technologies-overline">
+        <span class="overline-dot"></span>
+        МОИ НАВЫКИ И ИНСТРУМЕНТЫ
+      </span>
+
+      <h2>
+        Технологии,<br>
+        <span>которыми я владею.</span>
+      </h2>
+
+      <p>
+        В процессе изучения веб-разработки я знакомлюсь
+        с разными технологиями и применяю их на практике.
+        Вот инструменты, с которыми я уже работаю.
+      </p>
+
+    </div>
+
+    <div class="carousel-shell technology-carousel" data-carousel="technologies">
+      <button class="carousel-arrow carousel-prev" type="button" aria-label="Предыдущие технологии">←</button>
+      <div class="carousel-viewport" tabindex="0" aria-label="Карусель технологий">
+        <div class="carousel-track technology-grid">
+          <article class="technology-card tech-html">
+            <div class="technology-icon">&lt;/&gt;</div>
+            <span class="technology-number">01 / 08</span>
+            <div class="technology-content"><h3>HTML5</h3><p>Создаю структуру веб-страниц, использую заголовки, абзацы, ссылки, изображения и семантические элементы.</p>
+              <details class="tech-details"><summary>Посмотреть применение</summary><p>Создаю семантическую разметку, использую заголовки, списки, ссылки и изображения.</p></details>
+            </div>
+            <span class="technology-tag">СТРУКТУРА</span>
+          </article>
+          <article class="technology-card tech-css">
+            <div class="technology-icon">✳</div>
+            <span class="technology-number">02 / 08</span>
+            <div class="technology-content"><h3>CSS3</h3><p>Оформляю страницы, подбираю цвета и шрифты, настраиваю размеры, отступы, границы и эффекты.</p>
+              <details class="tech-details"><summary>Посмотреть применение</summary><p>Оформляю элементы сайта, настраиваю шрифты, цвета, отступы, рамки и эффекты.</p></details>
+            </div>
+            <span class="technology-tag">СТИЛИЗАЦИЯ</span>
+          </article>
+          <article class="technology-card tech-flex">
+            <div class="technology-icon">▤</div>
+            <span class="technology-number">03 / 08</span>
+            <div class="technology-content"><h3>Flexbox</h3><p>Использую гибкую модель расположения элементов, выравниваю содержимое и управляю расстояниями.</p>
+              <details class="tech-details"><summary>Посмотреть применение</summary><p>Выравниваю элементы по горизонтали и вертикали, распределяю свободное пространство.</p></details>
+            </div>
+            <span class="technology-tag">ГИБКАЯ ВЁРСТКА</span>
+          </article>
+          <article class="technology-card tech-grid">
+            <div class="technology-icon">▦</div>
+            <span class="technology-number">04 / 08</span>
+            <div class="technology-content"><h3>CSS Grid</h3><p>Создаю сеточные макеты, размещаю блоки по строкам и столбцам, формирую сложные композиции.</p>
+              <details class="tech-details"><summary>Посмотреть применение</summary><p>Создаю многоколоночные сетки, размещаю карточки и формирую структуру страницы.</p></details>
+            </div>
+            <span class="technology-tag">СЕТКИ И МАКЕТЫ</span>
+          </article>
+          <article class="technology-card tech-media">
+            <div class="technology-icon">⌘</div>
+            <span class="technology-number">05 / 08</span>
+            <div class="technology-content"><h3>Media Queries</h3><p>Настраиваю отображение сайта для разных устройств, используя медиазапросы и адаптивные размеры.</p>
+              <details class="tech-details"><summary>Посмотреть применение</summary><p>Использую медиазапросы, чтобы сайт корректно отображался на компьютерах, планшетах и телефонах.</p></details>
+            </div>
+            <span class="technology-tag">АДАПТИВНОСТЬ</span>
+          </article>
+          <article class="technology-card tech-variables">
+            <div class="technology-icon">⚙</div>
+            <span class="technology-number">06 / 08</span>
+            <div class="technology-content"><h3>CSS Variables</h3><p>Использую CSS-переменные для хранения цветов и других значений, поддерживая единый стиль сайта.</p>
+              <details class="tech-details"><summary>Посмотреть применение</summary><p>Создаю общие переменные для цветов и размеров, чтобы проще поддерживать единый стиль.</p></details>
+            </div>
+            <span class="technology-tag">ПЕРЕМЕННЫЕ СТИЛЕЙ</span>
+          </article>
+          <article class="technology-card tech-js">
+            <div class="technology-icon">JS</div>
+            <span class="technology-number">07 / 08</span>
+            <div class="technology-content"><h3>JavaScript</h3><p>Добавляю интерактивность: обрабатываю события, использую функции, условия и переменные.</p>
+              <details class="tech-details"><summary>Посмотреть применение</summary><p>Пишу обработчики событий, управляю поведением кнопок и форм, создаю простую логику интерфейса.</p></details>
+            </div>
+            <span class="technology-tag">ИНТЕРАКТИВНОСТЬ</span>
+          </article>
+          <article class="technology-card tech-dom">
+            <div class="technology-icon">⌘</div>
+            <span class="technology-number">08 / 08</span>
+            <div class="technology-content"><h3>DOM</h3><p>Обращаюсь к элементам HTML-страницы и меняю их содержимое, атрибуты и оформление с помощью JavaScript.</p>
+              <details class="tech-details"><summary>Посмотреть применение</summary><p>Использую querySelector, addEventListener, classList и другие методы для взаимодействия со страницей.</p></details>
+            </div>
+            <span class="technology-tag">РАБОТА С ЭЛЕМЕНТАМИ</span>
+          </article>
+        </div>
+      </div>
+      <button class="carousel-arrow carousel-next" type="button" aria-label="Следующие технологии">→</button>
+    </div>
+
+    <div class="technologies-bottom">
+
+      <div class="bottom-line"></div>
+
+      <p>
+        <span>✳</span>
+        Продолжаю учиться и открывать новые возможности!
+      </p>
+
+      <div class="bottom-line"></div>
+
+    </div>
+
+  </div>
+
+  <div class="tech-mascot" title="Нажми, чтобы сменить помощника!">
+  <img src="armin.png" alt="Армин помогает с технологиями">
+</div>
+
+</section>
+
+
+<section class="feedback-section" id="feedback" aria-labelledby="feedback-title">
+  <div class="feedback-inner">
+    <div class="feedback-copy">
+      <span class="feedback-overline"><span class="overline-dot"></span> ОБРАТНАЯ СВЯЗЬ</span>
+      <h2 id="feedback-title">Есть идея или вопрос?<br><span>Напишите мне.</span></h2>
+      <p>Оставьте сообщение через форму – я обязательно его прочитаю!</p>
+    </div>
+
+    <form class="feedback-form" id="feedback-form">
+      <div class="feedback-fields">
+        <label>Ваше имя
+          <input type="text" name="fi-sender-firstName" placeholder="Как к вам обращаться?" autocomplete="name" required>
+        </label>
+        <label>Электронная почта
+          <input type="email" name="fi-sender-email" placeholder="name@example.com" autocomplete="email" required>
+        </label>
+        <label class="feedback-message">Сообщение
+          <textarea name="fi-text-message" rows="5" placeholder="Расскажите, что вы хотели обсудить..." required></textarea>
+        </label>
+      </div>
+      <input class="feedback-honeypot" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn primary feedback-submit" type="submit">Отправить сообщение <span>↗</span></button>
+      <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+  </main>
+
+<script>
+  const startTime = Date.now();
+
+  document.body.classList.add("page-loading");
+
+  window.addEventListener("load", () => {
+    const preloader = document.getElementById("preloader");
+    const delay = Math.max(0, 1800 - (Date.now() - startTime));
+
+    setTimeout(() => {
+      preloader.classList.add("preloader-hidden");
+
+      document.body.classList.remove("page-loading");
+
+      setTimeout(() => preloader.remove(), 500);
+    }, delay);
+  });
+</script>
+
+
+<script>
+  const menuToggle = document.querySelector(".menu-toggle");
+  const navLinks = document.querySelector(".nav-links");
+  const navItems = document.querySelectorAll(".nav-link");
+
+  function setMenuState(isOpen) {
+    if (!menuToggle || !navLinks) return;
+
+    menuToggle.classList.toggle("is-active", isOpen);
+    navLinks.classList.toggle("is-open", isOpen);
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+    menuToggle.setAttribute(
+      "aria-label",
+      isOpen ? "Закрыть меню" : "Открыть меню"
+    );
+    document.body.classList.toggle("menu-open", isOpen);
+  }
+
+  menuToggle?.addEventListener("click", () => {
+    const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+    setMenuState(!isOpen);
+  });
+
+  navItems.forEach((link) => {
+    link.addEventListener("click", () => setMenuState(false));
+  });
+
+  document.addEventListener("click", (event) => {
+    if (
+      navLinks &&
+      menuToggle &&
+      !event.target.closest(".site-nav") &&
+      menuToggle.getAttribute("aria-expanded") === "true"
+    ) {
+      setMenuState(false);
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") setMenuState(false);
+  });
+
+  // Автоматическая подсветка пунктов навигации отключена.
+
+  // Небольшая обратная связь для ссылок-кнопок при нажатии.
+  document.querySelectorAll(".btn").forEach((button) => {
+    button.addEventListener("pointerdown", () => {
+      button.classList.add("is-pressed");
+    });
+
+    ["pointerup", "pointerleave", "blur"].forEach((eventName) => {
+      button.addEventListener(eventName, () => {
+        button.classList.remove("is-pressed");
+      });
+    });
+  });
+
+
+  window.addEventListener("resize", () => {
+    if (window.innerWidth > 760) setMenuState(false);
+  });
+</script>
+\n
+<script>
+
+(() => {
+  const reducedMotion = window.matchMedia(
+    '(prefers-reduced-motion: reduce)'
+  ).matches;
+
+  document.querySelectorAll('[data-carousel]').forEach((carousel) => {
+
+    const viewport = carousel.querySelector('.carousel-viewport');
+    const track = carousel.querySelector('.carousel-track');
+    const prev = carousel.querySelector('.carousel-prev');
+    const next = carousel.querySelector('.carousel-next');
+
+    if (!viewport || !track) return;
+
+    const originalCards = Array.from(track.children);
+    const count = originalCards.length;
+
+    if (!count) return;
+
+    originalCards.forEach(card => {
+      track.appendChild(card.cloneNode(true));
+    });
+
+    originalCards.forEach(card => {
+      track.appendChild(card.cloneNode(true));
+    });
+
+    let step = 0;
+    let setWidth = 0;
+    let center = 0;
+    let position = 0;
+
+    let dragging = false;
+    let lastX = 0;
+    let lastTime = 0;
+    let velocity = 0;
+
+    let animation = null;
+    let frameTime = 0;
+
+    const clamp = (v, min, max) =>
+      Math.max(min, Math.min(max, v));
+
+    
+function measure() {
+  const firstCard = track.children[0];
+
+  if (!firstCard) return;
+
+  const viewportWidth = viewport.clientWidth;
+
+  if (!viewportWidth) return;
+
+  let maxWidth = 320;
+
+  if (window.innerWidth <= 380) {
+    maxWidth = 250;
+  } else if (window.innerWidth <= 600) {
+    maxWidth = 285;
+  } else if (window.innerWidth <= 900) {
+    maxWidth = 300;
+  }
+
+  const cardWidth = Math.max(
+    180,
+    Math.min(maxWidth, viewportWidth - 10)
+  );
+
+  carousel.style.setProperty(
+    '--carousel-card-width',
+    cardWidth + 'px'
+  );
+
+  const styles = getComputedStyle(track);
+  const gap = parseFloat(styles.gap) || 0;
+
+  const actualWidth = firstCard.getBoundingClientRect().width;
+
+  if (!actualWidth) return;
+
+  const oldStep = step;
+
+  step = actualWidth + gap;
+  setWidth = step * count;
+
+  centerOffset = (viewportWidth - actualWidth) / 2;
+
+  if (oldStep > 0) {
+    position = position / oldStep * step;
+  }
+
+  normalize();
+  render();
+}
+
+    function normalize() {
+
+      if (!setWidth) return;
+
+      position =
+        ((position % setWidth) + setWidth) % setWidth;
+    }
+
+    function render() {
+
+      if (!setWidth) return;
+
+      const x = -setWidth + center - position;
+
+      track.style.transform =
+        `translate3d(${x}px, 0, 0)`;
+    }
+
+    function moveTo(target, duration = 450) {
+
+      if (!step) return;
+
+      velocity = 0;
+
+      if (reducedMotion) {
+        position = target;
+        normalize();
+        render();
+        return;
+      }
+
+      animation = {
+        from: position,
+        to: target,
+        start: performance.now(),
+        duration
+      };
+    }
+
+    function go(direction) {
+
+      if (!step) return;
+
+      const current = Math.round(position / step);
+      const target = (current + direction) * step;
+
+      moveTo(target, 450);
+    }
+
+    prev?.addEventListener('click', (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+      go(-1);
+    });
+
+    next?.addEventListener('click', (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+      go(1);
+    });
+
+    // Начало перетаскивания
+    viewport.addEventListener('pointerdown', (event) => {
+
+      // Только основная кнопка мыши или касание
+      if (event.pointerType === 'mouse' && event.button !== 0) {
+        return;
+      }
+
+      // Не перехватываем нажатия по интерактивным элементам
+      if (event.target.closest(
+        'button, summary, input, textarea, a, details'
+      )) {
+        return;
+      }
+
+      dragging = true;
+      animation = null;
+      velocity = 0;
+
+      lastX = event.clientX;
+      lastTime = performance.now();
+
+      viewport.classList.add('is-dragging');
+    });
+
+    // Движение мыши отслеживаем на всём окне
+    window.addEventListener('pointermove', (event) => {
+
+      if (!dragging) return;
+
+      const now = performance.now();
+      const dx = event.clientX - lastX;
+      const dt = Math.max(1, now - lastTime);
+
+      position -= dx;
+
+      const currentVelocity = -dx / dt;
+
+      velocity =
+        velocity * 0.35 +
+        currentVelocity * 0.65;
+
+      velocity = clamp(velocity, -2.5, 2.5);
+
+      lastX = event.clientX;
+      lastTime = now;
+
+      normalize();
+      render();
+
+    }, { passive: true });
+
+    // Отпускание мыши или пальца
+    function finishDrag() {
+
+      if (!dragging) return;
+
+      dragging = false;
+
+      viewport.classList.remove('is-dragging');
+
+      // Оставляем движение по инерции
+      if (Math.abs(velocity) < 0.025) {
+        velocity = 0;
+
+        const target = Math.round(position / step) * step;
+
+        moveTo(target, 350);
+      }
+
+    }
+
+    window.addEventListener('pointerup', finishDrag);
+    window.addEventListener('pointercancel', finishDrag);
+    window.addEventListener('blur', finishDrag);
+
+    // Анимационный цикл
+    function tick(now) {
+
+      const dt = Math.min(
+        32,
+        Math.max(0, now - (frameTime || now))
+      );
+
+      frameTime = now;
+
+      if (!dragging && animation) {
+
+        const progress = clamp(
+          (now - animation.start) / animation.duration,
+          0,
+          1
+        );
+
+        // Плавное ускорение и замедление
+        const eased =
+          progress < 0.5
+            ? 4 * progress ** 3
+            : 1 - Math.pow(-2 * progress + 2, 3) / 2;
+
+        position =
+          animation.from +
+          (animation.to - animation.from) * eased;
+
+        if (progress >= 1) {
+
+          position = animation.to;
+          animation = null;
+
+          normalize();
+        }
+
+        render();
+
+      } else if (
+        !dragging &&
+        !animation &&
+        Math.abs(velocity) > 0.012 &&
+        !reducedMotion
+      ) {
+
+        // Инерционное движение
+        position += velocity * dt;
+
+        // Постепенное торможение
+        velocity *= Math.exp(-dt / 420);
+
+        if (Math.abs(velocity) < 0.012) {
+
+          velocity = 0;
+
+          const target =
+            Math.round(position / step) * step;
+
+          moveTo(target, 350);
+        }
+
+        normalize();
+        render();
+      }
+
+      requestAnimationFrame(tick);
+    }
+
+    // Изменение размера экрана
+    if ('ResizeObserver' in window) {
+
+      const observer = new ResizeObserver(measure);
+      observer.observe(viewport);
+
+    } else {
+
+      window.addEventListener('resize', measure);
+    }
+
+    // Первоначальная настройка
+    requestAnimationFrame(() => {
+
+      measure();
+
+      requestAnimationFrame(tick);
+
+    });
+
+  });
+
+})();
+</script>
+
+<script src="https://forminit.com/sdk/v1/forminit.js"></script>
+<script>
+(() => {
+  const form = document.getElementById('feedback-form');
+  if (!form) return;
+  const status = document.getElementById('form-status');
+  const button = form.querySelector('button[type="submit"]');
+  const formId = 'lxzyclutv4s';
+
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    if (form.querySelector('[name="_gotcha"]').value) return;
+
+    if (typeof Forminit === 'undefined') {
+      status.textContent = 'Не удалось загрузить сервис отправки. Попробуйте позже.';
+      status.className = 'form-status status-error';
+      return;
+    }
+
+    button.disabled = true;
+    button.textContent = 'Отправляем...';
+    status.textContent = 'Пожалуйста, подождите.';
+    status.className = 'form-status status-loading';
+
+    try {
+      const forminit = new Forminit();
+      const { error } = await forminit.submit(formId, new FormData(form));
+      if (error) throw new Error(error.message || 'Не удалось отправить сообщение.');
+
+      form.reset();
+      status.textContent = 'Спасибо! Сообщение успешно отправлено.';
+      status.className = 'form-status status-success';
+    } catch (error) {
+      status.textContent = error.message || 'Ошибка отправки. Попробуйте ещё раз.';
+      status.className = 'form-status status-error';
+    } finally {
+      button.disabled = false;
+      button.innerHTML = 'Отправить сообщение <span>↗</span>';
+    }
+  });
+})();
+</script>
+
+<script>
+  $(document).ready(function () {
+    let currentCharacter = 'armin';
+
+    $('.tech-mascot').click(function () {
+      const $mascot = $(this);
+      const $img = $mascot.find('img');
+      const $badge = $mascot.find('.mascot-badge');
+
+      $img.fadeOut(180, function () {
+        if (currentCharacter === 'armin') {
+          $img
+            .attr('src', 'kazuha.png')
+            .attr('alt', 'Каэдэхара Кадзуха помогает с технологиями');
+          currentCharacter = 'kazuha';
+        } else {
+          $img
+            .attr('src', 'armin.png')
+            .attr('alt', 'Армин помогает с технологиями');
+          currentCharacter = 'armin';
+        }
+
+        $img.fadeIn(220);
+      });
+    });
+  });
+</script>
+
+</body>
+</html>
